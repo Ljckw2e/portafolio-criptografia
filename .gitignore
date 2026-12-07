@@ -22,3 +22,10 @@ pnpm-debug.log*
 
 # jetbrains setting folder
 .idea/
+
+# Nunca subir llaves privadas
+*secret*.asc
+*private*.asc
+*privada*
+*.gpg
+*.key
